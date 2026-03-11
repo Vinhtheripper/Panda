@@ -1,0 +1,7 @@
+[
+  { "name": "Laptop", "description": "Laptops for study and work", "isActive": true },
+  { "name": "Smartphone", "description": "Latest mobile phones", "isActive": true },
+  { "name": "Headphone", "description": "Audio accessories", "isActive": true },
+  { "name": "Tablet", "description": "Tablets for entertainment", "isActive": true },
+  { "name": "Smartwatch", "description": "Wearable devices", "isActive": true }
+]

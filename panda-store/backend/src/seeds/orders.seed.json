@@ -1,0 +1,42 @@
+[
+  {
+    "seedKey": "ORD-001",
+    "customerEmail": "customer1@panda.com",
+    "status": "paid",
+    "totalAmount": 1698,
+    "createdAt": "2026-01-10T09:00:00.000Z",
+    "paidAt": "2026-01-10T09:30:00.000Z"
+  },
+  {
+    "seedKey": "ORD-002",
+    "customerEmail": "customer2@panda.com",
+    "status": "paid",
+    "totalAmount": 2098,
+    "createdAt": "2026-01-18T10:00:00.000Z",
+    "paidAt": "2026-01-18T10:40:00.000Z"
+  },
+  {
+    "seedKey": "ORD-003",
+    "customerEmail": "customer3@panda.com",
+    "status": "paid",
+    "totalAmount": 999,
+    "createdAt": "2026-02-02T08:20:00.000Z",
+    "paidAt": "2026-02-02T08:50:00.000Z"
+  },
+  {
+    "seedKey": "ORD-004",
+    "customerEmail": "customer4@panda.com",
+    "status": "paid",
+    "totalAmount": 2598,
+    "createdAt": "2026-02-20T14:00:00.000Z",
+    "paidAt": "2026-02-20T14:35:00.000Z"
+  },
+  {
+    "seedKey": "ORD-005",
+    "customerEmail": "customer5@panda.com",
+    "status": "cart",
+    "totalAmount": 399,
+    "createdAt": "2026-03-05T11:15:00.000Z",
+    "paidAt": null
+  }
+]

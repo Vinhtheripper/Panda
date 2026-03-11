@@ -1,0 +1,62 @@
+[
+  {
+    "orderSeedKey": "ORD-001",
+    "productModel": "WH1000XM6",
+    "quantity": 1,
+    "priceSnapshot": 399
+  },
+  {
+    "orderSeedKey": "ORD-001",
+    "productModel": "IPADAIR13",
+    "quantity": 1,
+    "priceSnapshot": 799
+  },
+  {
+    "orderSeedKey": "ORD-001",
+    "productModel": "AWS11",
+    "quantity": 1,
+    "priceSnapshot": 499
+  },
+  {
+    "orderSeedKey": "ORD-002",
+    "productModel": "SGS26-256",
+    "quantity": 1,
+    "priceSnapshot": 1099
+  },
+  {
+    "orderSeedKey": "ORD-002",
+    "productModel": "IP16-128",
+    "quantity": 1,
+    "priceSnapshot": 999
+  },
+  {
+    "orderSeedKey": "ORD-003",
+    "productModel": "IP16-128",
+    "quantity": 1,
+    "priceSnapshot": 999
+  },
+  {
+    "orderSeedKey": "ORD-004",
+    "productModel": "MBA-M3-13",
+    "quantity": 1,
+    "priceSnapshot": 1299
+  },
+  {
+    "orderSeedKey": "ORD-004",
+    "productModel": "XPS13-9340",
+    "quantity": 1,
+    "priceSnapshot": 1199
+  },
+  {
+    "orderSeedKey": "ORD-004",
+    "productModel": "WH1000XM6",
+    "quantity": 1,
+    "priceSnapshot": 100
+  },
+  {
+    "orderSeedKey": "ORD-005",
+    "productModel": "WH1000XM6",
+    "quantity": 1,
+    "priceSnapshot": 399
+  }
+]

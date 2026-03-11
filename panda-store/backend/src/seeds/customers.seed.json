@@ -1,0 +1,57 @@
+[
+  {
+    "fullName": "Nguyen Van A",
+    "email": "customer1@panda.com",
+    "password": "123456",
+    "phone": "0911000001",
+    "address": "District 1, HCM",
+    "avatar": "https://i.pravatar.cc/150?img=21",
+    "totalSpent": 2500,
+    "isVIP": false,
+    "isActive": true
+  },
+  {
+    "fullName": "Tran Thi B",
+    "email": "customer2@panda.com",
+    "password": "123456",
+    "phone": "0911000002",
+    "address": "District 3, HCM",
+    "avatar": "https://i.pravatar.cc/150?img=22",
+    "totalSpent": 9200,
+    "isVIP": true,
+    "isActive": true
+  },
+  {
+    "fullName": "Le Van C",
+    "email": "customer3@panda.com",
+    "password": "123456",
+    "phone": "0911000003",
+    "address": "Thu Duc, HCM",
+    "avatar": "https://i.pravatar.cc/150?img=23",
+    "totalSpent": 4700,
+    "isVIP": false,
+    "isActive": true
+  },
+  {
+    "fullName": "Pham Thi D",
+    "email": "customer4@panda.com",
+    "password": "123456",
+    "phone": "0911000004",
+    "address": "Binh Thanh, HCM",
+    "avatar": "https://i.pravatar.cc/150?img=24",
+    "totalSpent": 15000,
+    "isVIP": true,
+    "isActive": true
+  },
+  {
+    "fullName": "Hoang Van E",
+    "email": "customer5@panda.com",
+    "password": "123456",
+    "phone": "0911000005",
+    "address": "Go Vap, HCM",
+    "avatar": "https://i.pravatar.cc/150?img=25",
+    "totalSpent": 3300,
+    "isVIP": false,
+    "isActive": true
+  }
+]

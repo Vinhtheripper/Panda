@@ -1,0 +1,42 @@
+[
+  {
+    "fullName": "Alice Nguyen",
+    "email": "employee1@panda.com",
+    "password": "123456",
+    "phone": "0900000001",
+    "avatar": "https://i.pravatar.cc/150?img=11",
+    "isActive": true
+  },
+  {
+    "fullName": "Bob Tran",
+    "email": "employee2@panda.com",
+    "password": "123456",
+    "phone": "0900000002",
+    "avatar": "https://i.pravatar.cc/150?img=12",
+    "isActive": true
+  },
+  {
+    "fullName": "Charlie Pham",
+    "email": "employee3@panda.com",
+    "password": "123456",
+    "phone": "0900000003",
+    "avatar": "https://i.pravatar.cc/150?img=13",
+    "isActive": true
+  },
+  {
+    "fullName": "Diana Le",
+    "email": "employee4@panda.com",
+    "password": "123456",
+    "phone": "0900000004",
+    "avatar": "https://i.pravatar.cc/150?img=14",
+    "isActive": true
+  },
+  {
+    "fullName": "Ethan Ho",
+    "email": "employee5@panda.com",
+    "password": "123456",
+    "phone": "0900000005",
+    "avatar": "https://i.pravatar.cc/150?img=15",
+    "isActive": true
+  }
+]

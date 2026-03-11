@@ -1,0 +1,79 @@
+[
+  {
+    "name": "MacBook Air M3",
+    "model": "MBA-M3-13",
+    "madeBy": "Apple",
+    "price": 1299,
+    "stock": 30,
+    "imageUrl": "https://picsum.photos/seed/macbook/400/300",
+    "description": "Lightweight laptop with M3 chip",
+    "categoryName": "Laptop",
+    "isActive": true
+  },
+  {
+    "name": "Dell XPS 13",
+    "model": "XPS13-9340",
+    "madeBy": "Dell",
+    "price": 1199,
+    "stock": 20,
+    "imageUrl": "https://picsum.photos/seed/xps/400/300",
+    "description": "Premium ultrabook",
+    "categoryName": "Laptop",
+    "isActive": true
+  },
+  {
+    "name": "iPhone 16",
+    "model": "IP16-128",
+    "madeBy": "Apple",
+    "price": 999,
+    "stock": 60,
+    "imageUrl": "https://picsum.photos/seed/iphone/400/300",
+    "description": "New generation iPhone",
+    "categoryName": "Smartphone",
+    "isActive": true
+  },
+  {
+    "name": "Samsung Galaxy S26",
+    "model": "SGS26-256",
+    "madeBy": "Samsung",
+    "price": 1099,
+    "stock": 45,
+    "imageUrl": "https://picsum.photos/seed/galaxy/400/300",
+    "description": "Flagship Android phone",
+    "categoryName": "Smartphone",
+    "isActive": true
+  },
+  {
+    "name": "Sony WH-1000XM6",
+    "model": "WH1000XM6",
+    "madeBy": "Sony",
+    "price": 399,
+    "stock": 80,
+    "imageUrl": "https://picsum.photos/seed/sony/400/300",
+    "description": "Noise cancelling headphone",
+    "categoryName": "Headphone",
+    "isActive": true
+  },
+  {
+    "name": "iPad Air 13",
+    "model": "IPADAIR13",
+    "madeBy": "Apple",
+    "price": 799,
+    "stock": 40,
+    "imageUrl": "https://picsum.photos/seed/ipad/400/300",
+    "description": "Powerful tablet",
+    "categoryName": "Tablet",
+    "isActive": true
+  },
+  {
+    "name": "Apple Watch Series 11",
+    "model": "AWS11",
+    "madeBy": "Apple",
+    "price": 499,
+    "stock": 35,
+    "imageUrl": "https://picsum.photos/seed/watch/400/300",
+    "description": "Smartwatch with health features",
+    "categoryName": "Smartwatch",
+    "isActive": true
+  }
+]
